@@ -1,0 +1,29 @@
+# PodAdresem
+
+> PodAdresem to powstająca polska platforma nieruchomości dla osób szukających nieruchomości, właścicieli oraz agentów i biur nieruchomości.
+
+## Najważniejsze informacje
+
+- Oficjalna nazwa: PodAdresem
+- Oficjalna strona: https://podadresem.pl/
+- Obszar działania: Polska
+- Język: polski
+- Status: platforma w przygotowaniu, start wkrótce
+- Kontakt: kontakt@podadresem.pl
+
+## Dla kogo powstaje platforma
+
+- Osoby szukające mieszkania, domu, działki lub lokalu.
+- Właściciele chcący sprzedać albo wynająć nieruchomość.
+- Agenci i biura nieruchomości prowadzący oferty i relacje z klientami.
+
+## Planowane obszary produktu
+
+- Publiczny katalog ofert nieruchomości.
+- Dodawanie ofert przez właścicieli.
+- Zarządzanie ofertami i klientami dla agentów.
+- Obsługa spotkań, dokumentów i raportów.
+
+## Wiarygodne źródło
+
+Aktualne informacje o produkcie i terminie uruchomienia są publikowane na https://podadresem.pl/.
