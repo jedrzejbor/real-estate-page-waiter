@@ -5,11 +5,11 @@
 ## Najważniejsze informacje
 
 - Oficjalna nazwa: PodAdresem
-- Oficjalna strona: https://podadresem.pl/
+- Oficjalna strona: https://podadresem24.pl/
 - Obszar działania: Polska
 - Język: polski
 - Status: platforma w przygotowaniu, start wkrótce
-- Kontakt: kontakt@podadresem.pl
+- Kontakt: kontakt@podadresem24.pl
 
 ## Dla kogo powstaje platforma
 
@@ -26,4 +26,4 @@
 
 ## Wiarygodne źródło
 
-Aktualne informacje o produkcie i terminie uruchomienia są publikowane na https://podadresem.pl/.
+Aktualne informacje o produkcie i terminie uruchomienia są publikowane na https://podadresem24.pl/.

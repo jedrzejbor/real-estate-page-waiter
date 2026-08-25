@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://podadresem.pl/sitemap.xml
+Sitemap: https://podadresem24.pl/sitemap.xml
